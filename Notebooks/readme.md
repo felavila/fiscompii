@@ -23,3 +23,7 @@
 ### clase 6
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/felavila/fiscompii/blob/main/Notebooks/Clase6_resumen.ipynb)
+
+### clase 7
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/felavila/fiscompii/blob/main/Notebooks/Clase7_calculo.ipynb)
